@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Java / Maven (backend)
+backend/target/
+backend/.mvn/
+*.class
+
+# Next.js / Node (frontend)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.vercel/
+
+# Build artifacts
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.temp
